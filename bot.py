@@ -1,7 +1,7 @@
 import os, time, requests
 
-TOKEN = os.environ["TOKEN"]
-CHAT_ID = os.environ["CHAT_ID"]
+TOKEN = os.environ["TELEGRAM_TOKEN"]
+CHAT_ID = os.environ["TELEGRAM_CHAT_ID"]
 API = "https://api.india.delta.exchange/v2/history/candles"
 FRAMES = {"1m": 60, "3m": 180, "5m": 300}
 
